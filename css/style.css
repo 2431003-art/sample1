@@ -1,0 +1,263 @@
+header {
+  position: relative;
+}
+header .main_img {
+  width: 100%;
+  height: 800px;
+  display: block;
+  object-fit: cover;
+}
+header .sub_img {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 120px;
+}
+
+main section.about {
+  text-align: center;
+  padding: 0 5%;
+}
+main section.about h2 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-top: 80px;
+  margin-bottom: 20px;
+}
+main section.about p {
+  font-size: 14px;
+  margin-bottom: 40px;
+}
+@media (min-width: 768px) {
+  main section.gallery {
+    display: flex;
+  }
+}
+main section.gallery .archive {
+  position: relative;
+  margin-bottom: 5rem;
+}
+main section.gallery .archive img {
+  width: 100%;
+  height: auto;
+  display: block;
+  padding: 1rem;
+}
+main section.gallery .archive .overlay {
+  position: absolute;
+  top: 40%;
+  right: 2rem;
+  left: 2rem;
+  background-color: rgba(112, 112, 112, 0.5);
+  color: #fff;
+  padding: 2rem;
+  font-size: 2rem;
+  text-align: center;
+}
+main section.gallery .archive .overlay h2 {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+main section.gallery .archive .overlay p {
+  font-size: 14px;
+  font-weight: bold;
+}
+main section.gallery .News {
+  position: relative;
+  margin-bottom: 5rem;
+}
+main section.gallery .News img {
+  width: 100%;
+  height: auto;
+  display: block;
+  padding: 1rem;
+}
+main section.gallery .News .overlay {
+  position: absolute;
+  top: 40%;
+  right: 2rem;
+  left: 2rem;
+  background-color: rgba(112, 112, 112, 0.5);
+  color: #fff;
+  padding: 2rem;
+  font-size: 2rem;
+  text-align: center;
+}
+main section.gallery .News .overlay h2 {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+main section.gallery .News .overlay p {
+  font-size: 14px;
+  font-weight: bold;
+}
+main section.fashion {
+  position: relative;
+  margin-bottom: 5rem;
+  height: 520px;
+  background-image: url(../img/fashion.jpg);
+  background-size: cover;
+  background-position: center;
+  padding: 35px 0;
+}
+main section.fashion .inner {
+  text-align: center;
+}
+main section.fashion .inner h2 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+main section.fashion .inner p {
+  font-size: 14px;
+  padding: 0 2rem;
+}
+main section.fashion a {
+  display: flex;
+  border: 2px solid #000000;
+  justify-content: center;
+  align-items: center;
+  width: 200px;
+  height: 50px;
+  margin: 3rem auto;
+}
+main section.catalog_antique {
+  background-color: #F5F5F5;
+  padding: 40px 0;
+}
+@media (min-width: 768px) {
+  main section.catalog_antique {
+    padding: 60px 0;
+  }
+}
+main section.catalog_antique .container {
+  margin: 0 auto;
+  padding: 0 5%;
+  max-width: 1200px;
+}
+@media (min-width: 768px) {
+  main section.catalog_antique .container .container_catalog {
+    display: flex;
+    margin-bottom: 120px;
+  }
+}
+main section.catalog_antique .container .container_catalog img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+@media (min-width: 768px) {
+  main section.catalog_antique .container .container_catalog img {
+    width: 50%;
+    margin-right: 3rem;
+  }
+}
+main section.catalog_antique .container .container_catalog .catalog {
+  margin-top: 5rem;
+}
+main section.catalog_antique .container .container_catalog .catalog h2 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 3rem;
+  text-align: center;
+}
+main section.catalog_antique .container .container_catalog .catalog p {
+  font-size: 14px;
+  line-height: 21px;
+  margin-bottom: 1rem;
+}
+@media (min-width: 768px) {
+  main section.catalog_antique .container .container_antique {
+    display: flex;
+  }
+}
+main section.catalog_antique .container .container_antique .antique {
+  margin-top: 5rem;
+}
+main section.catalog_antique .container .container_antique .antique h2 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 3rem;
+  text-align: center;
+}
+main section.catalog_antique .container .container_antique .antique p {
+  font-size: 14px;
+  line-height: 21px;
+  margin-bottom: 1rem;
+}
+main section.catalog_antique .container .container_antique .antique a {
+  display: flex;
+  border: 2px solid #000000;
+  justify-content: center;
+  align-items: center;
+  width: 200px;
+  height: 50px;
+  margin: 60px auto;
+}
+main section.catalog_antique .container .container_antique img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+@media (min-width: 768px) {
+  main section.catalog_antique .container .container_antique img {
+    width: 50%;
+    margin-left: 3rem;
+  }
+}
+
+footer .footer_inner {
+  background-color: #333333;
+  color: #fff;
+  padding: 40px 0 60px 0;
+}
+@media (min-width: 768px) {
+  footer .footer_inner {
+    display: flex;
+  }
+}
+footer .footer_inner img {
+  display: block;
+  width: 150px;
+  height: auto;
+  margin: 0 auto;
+}
+footer .footer_inner .footer-menu {
+  padding: 0 5%;
+  margin-top: 30px;
+}
+footer .footer_inner .footer-menu h2 {
+  font-size: 16px;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+footer .footer_inner .footer-menu ul li {
+  font-size: 12px;
+  line-height: 24px;
+}
+footer .footer_inner .footer-menu {
+  margin-top: 30px;
+}
+@media (min-width: 768px) {
+  footer .footer_inner .footer-menu {
+    width: 30%;
+  }
+}
+footer .footer_inner .footer-menu h2 {
+  font-size: 16px;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+footer .footer_inner .footer-menu p {
+  font-size: 12px;
+  line-height: 24px;
+}
+footer .copyright {
+  padding: 30px 0;
+}
+footer .copyright p {
+  font-size: 12px;
+  text-align: center;
+}/*# sourceMappingURL=style.css.map */
